@@ -1,0 +1,49 @@
+:root { color-scheme: dark; background: #222; }
+body {
+  max-width: 58rem;
+  margin: 2.5rem auto;
+  padding: 0 1.25rem;
+  color: #ccc;
+  font: .8125rem/1.6 ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  overflow-wrap: anywhere;
+}
+h1, h2, h3, p { margin: 0; }
+h1 { font-size: 1.125rem; }
+h2 { font-size: .875rem; }
+h3 { font-size: inherit; }
+a { color: #8cb4ff; }
+a:visited { color: #c5a3e6; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.masthead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .25rem 1.5rem;
+  padding-bottom: .75rem;
+  border-bottom: 1px solid #333;
+}
+nav { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
+.home {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: 3rem;
+  margin-top: 1.75rem;
+}
+h2 { margin-bottom: .75rem; }
+.category { padding: .6rem 0; border-top: 1px solid #333; }
+.empty { color: #999; }
+.category ul { margin: .25rem 0 0; padding-left: 2ch; }
+@media (max-width: 40rem) {
+  body { margin-top: 1.25rem; }
+  .home { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
+}
+
+.essay {
+  max-width: 68ch;
+  margin-top: 1.75rem;
+}
+.essay h1,
+.essay p {
+  margin-bottom: 1rem;
+}
